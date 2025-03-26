@@ -7,3 +7,13 @@ The RFID player allows users to put on music using RFID tags and an RFID scanner
 - a lot of RFID-tags ([Link to aliexpress](aliexpress.com/item/32814647380.html)
 - usb rfid scanner ([Link to aliexpress](https://www.aliexpress.com/item/32790407197.html))
 - Optionally plastic sleeves ([Link to aliexpress](https://www.aliexpress.com/item/1005007369596457.html))
+
+## Usage
+### Setup
+You need to run the `qobuz-player` with both `rfid` and `web` arguments:
+```
+qobuz-player --rfid --web open
+```
+
+### Linking tags with albums or playlists
+Click the "Link" button on album or playlist pages, and then scan an RFID tag. Afterwards whenever this tag is scanned, the given album or playlist will be played.
