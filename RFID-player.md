@@ -1,4 +1,5 @@
 The RFID player allows users to put on music using RFID tags and an RFID scanner. 
+![rfid player](https://github.com/SofusA/qobuz-player/raw/main/assets/rfid-player.gif?raw=true)
 
 ## Hardware
 - Speaker system with amplifier 
@@ -17,3 +18,5 @@ qobuz-player --rfid --web open
 
 ### Linking tags with albums or playlists
 Click the "Link" button on album or playlist pages, and then scan an RFID tag. Afterwards whenever this tag is scanned, the given album or playlist will be played.
+
+<img src="https://github.com/SofusA/qobuz-player/raw/main/assets/link-album.png?raw=true" width="240">
