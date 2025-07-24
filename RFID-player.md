@@ -9,6 +9,9 @@ The RFID player allows users to put on music using RFID tags and an RFID scanner
 - usb rfid scanner ([Link to aliexpress](https://www.aliexpress.com/item/32790407197.html))
 - Optionally plastic sleeves ([Link to aliexpress](https://www.aliexpress.com/item/1005007369596457.html))
 
+## Album cards
+This tool can be used to print album cards: (sofusa/album-card-generator)[https://github.com/SofusA/album-card-generator]
+
 ## Usage
 ### Setup
 You need to run the `qobuz-player` with both `rfid` and `web` arguments:
