@@ -10,7 +10,7 @@ The RFID player allows users to put on music using RFID tags and an RFID scanner
 - Optionally plastic sleeves ([Link to aliexpress](https://www.aliexpress.com/item/1005007369596457.html))
 
 ## Album cards
-This tool can be used to print album cards: (sofusa/album-card-generator)[https://github.com/SofusA/album-card-generator]
+This tool can be used to print album cards: [sofusa/album-card-generator](https://github.com/SofusA/album-card-generator)
 
 ## Usage
 ### Setup
