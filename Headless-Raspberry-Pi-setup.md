@@ -6,7 +6,7 @@ You need to set your raspberry pi to auto login using `raspi-config`
 Add the following line to your `~/.bashrc`, to start `qobuz-player` on startup:
 ```lang=bash
 if [ -z "$SSH_TTY" ]; then
-    qobuz-player --web --rfid --password PASSWORD --username me@test.com open
+    qobuz-player --web --rfid --password PASSWORD --username me@test.com
 fi
 ```
 Edit flags to match your setup.
