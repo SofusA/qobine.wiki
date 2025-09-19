@@ -16,7 +16,7 @@ This tool can be used to print album cards: [sofusa/album-card-generator](https:
 ### Setup
 You need to run the `qobuz-player` with both `rfid` and `web` arguments:
 ```
-qobuz-player --rfid --web open
+qobuz-player --rfid --web
 ```
 
 ### Linking tags with albums or playlists
